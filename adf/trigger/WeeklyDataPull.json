@@ -1,0 +1,32 @@
+{
+    "name": "WeeklyDataPull",
+    "properties": {
+        "annotations": [],
+        "runtimeState": "Started",
+        "pipelines": [
+            {
+                "pipelineReference": {
+                    "referenceName": "CopyDatafromSQLDB",
+                    "type": "PipelineReference"
+                },
+                "parameters": {
+                    "Pipelineschedule": "Weekly"
+                }
+            }
+        ],
+        "type": "ScheduleTrigger",
+        "typeProperties": {
+            "recurrence": {
+                "frequency": "Week",
+                "interval": 1,
+                "startTime": "2026-11-22T00:00:00",
+                "timeZone": "India Standard Time",
+                "schedule": {
+                    "minutes": [0],
+                    "hours": [1],
+                    "weekDays": ["Sunday"]
+                }
+            }
+        }
+    }
+}
